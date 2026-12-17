@@ -1,0 +1,14 @@
+{
+  "domain": "roomflow_family",
+  "name": "RoomFlow Family",
+  "after_dependencies": [],
+  "codeowners": ["@Nero8Eye"],
+  "config_flow": true,
+  "dependencies": ["http", "frontend", "panel_custom"],
+  "documentation": "https://github.com/Nero8Eye/roomflow-family",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/Nero8Eye/roomflow-family/issues",
+  "requirements": [],
+  "version": "0.9.0"
+}

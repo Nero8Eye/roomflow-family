@@ -1,0 +1,643 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "RoomFlow Family",
+        "description": "Set up RoomFlow Family. People, measurements and the pregnancy are managed in the RoomFlow Family panel afterwards."
+      }
+    },
+    "abort": {
+      "already_configured": "RoomFlow Family is already set up."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "age": {
+        "name": "Age"
+      },
+      "height": {
+        "name": "Height"
+      },
+      "weight": {
+        "name": "Weight"
+      },
+      "head": {
+        "name": "Head circumference"
+      },
+      "chest": {
+        "name": "Chest circumference"
+      },
+      "belly": {
+        "name": "Belly circumference"
+      },
+      "hip": {
+        "name": "Hip circumference"
+      },
+      "shoe": {
+        "name": "Shoe size"
+      },
+      "bra": {
+        "name": "Bra size"
+      },
+      "top": {
+        "name": "Top size"
+      },
+      "pants": {
+        "name": "Trouser size"
+      },
+      "pants_length": {
+        "name": "Trouser length"
+      },
+      "percentile_weight": {
+        "name": "Weight percentile"
+      },
+      "percentile_height": {
+        "name": "Height percentile"
+      },
+      "percentile_head": {
+        "name": "Head circumference percentile"
+      },
+      "due_date": {
+        "name": "Due date"
+      },
+      "gestational_age": {
+        "name": "Week of pregnancy"
+      },
+      "days_to_due": {
+        "name": "Days until due date"
+      },
+      "pregnancy_progress": {
+        "name": "Pregnancy progress"
+      },
+      "trimester": {
+        "name": "Trimester"
+      },
+      "size_comparison": {
+        "name": "Size comparison"
+      },
+      "neck": {
+        "name": "Neck circumference"
+      },
+      "shoulder": {
+        "name": "Shoulder width"
+      },
+      "waist": {
+        "name": "Waist circumference"
+      },
+      "upper_arm": {
+        "name": "Upper arm circumference"
+      },
+      "wrist": {
+        "name": "Wrist circumference"
+      },
+      "arm_length": {
+        "name": "Arm length"
+      },
+      "thigh": {
+        "name": "Thigh circumference"
+      },
+      "knee": {
+        "name": "Knee circumference"
+      },
+      "calf": {
+        "name": "Calf circumference"
+      },
+      "ankle": {
+        "name": "Ankle circumference"
+      },
+      "inseam": {
+        "name": "Inseam length"
+      },
+      "fetal_weight": {
+        "name": "Estimated weight (unborn)"
+      },
+      "fetal_length": {
+        "name": "Length (unborn)"
+      },
+      "fetal_head": {
+        "name": "Head circumference (unborn)"
+      },
+      "fetal_belly": {
+        "name": "Abdominal circumference (unborn)"
+      },
+      "underbust": {
+        "name": "Underbust circumference"
+      },
+      "shoe_heels": {
+        "name": "Shoe size (heels)"
+      },
+      "ring_left": {
+        "name": "Ring size, left ring finger"
+      },
+      "ring_right": {
+        "name": "Ring size, right ring finger"
+      },
+      "jacket": {
+        "name": "Jacket size"
+      },
+      "dress": {
+        "name": "Dress size"
+      },
+      "underwear": {
+        "name": "Underwear size"
+      },
+      "socks": {
+        "name": "Sock size"
+      },
+      "gloves": {
+        "name": "Glove size"
+      },
+      "hat": {
+        "name": "Hat size"
+      },
+      "temperature": {
+        "name": "Body temperature"
+      },
+      "bp_systolic": {
+        "name": "Blood pressure (systolic)"
+      },
+      "bp_diastolic": {
+        "name": "Blood pressure (diastolic)"
+      },
+      "heart_rate": {
+        "name": "Heart rate"
+      },
+      "resting_pulse": {
+        "name": "Resting pulse"
+      },
+      "diaper_size": {
+        "name": "Diaper size"
+      },
+      "fetal_bpd": {
+        "name": "Biparietal diameter (ultrasound)"
+      },
+      "fetal_femur": {
+        "name": "Femur length (ultrasound)"
+      },
+      "fetal_heartrate": {
+        "name": "Heart rate (ultrasound)"
+      },
+      "fetal_fluid": {
+        "name": "Amniotic fluid index (ultrasound)"
+      },
+      "diary_feedings_today": {
+        "name": "Feedings today"
+      },
+      "diary_milk_today": {
+        "name": "Milk today"
+      },
+      "diary_wet_diapers_today": {
+        "name": "Wet diapers today"
+      },
+      "diary_stools_today": {
+        "name": "Stools today"
+      },
+      "diary_sleep_today": {
+        "name": "Sleep today"
+      },
+      "diary_last_feeding": {
+        "name": "Last feeding"
+      },
+      "diary_last_diaper": {
+        "name": "Last diaper change"
+      },
+      "diary_next_sleep": {
+        "name": "Next sleep"
+      },
+      "diary_sleep_state": {
+        "name": "Sleep status",
+        "state": {
+          "sleeping": "Sleeping",
+          "awake": "Awake",
+          "unknown": "Unknown"
+        }
+      },
+      "medication_next_dose": {
+        "name": "Next dose possible"
+      },
+      "diary_feeding_state": {
+        "name": "Breastfeeding status",
+        "state": {
+          "feeding": "Feeding",
+          "idle": "Idle"
+        }
+      }
+    }
+  },
+  "services": {
+    "add_measurement": {
+      "name": "Add measurement",
+      "description": "Adds measurements for a person. Values for a day that already has an entry are merged into it.",
+      "fields": {
+        "person": {
+          "name": "Person",
+          "description": "Name of the person as entered in the panel."
+        },
+        "date": {
+          "name": "Date",
+          "description": "Day of the measurement. Defaults to today."
+        },
+        "height": {
+          "name": "Height",
+          "description": "Body height or length in cm."
+        },
+        "weight": {
+          "name": "Weight",
+          "description": "Weight in kg."
+        },
+        "head": {
+          "name": "Head circumference",
+          "description": "Head circumference in cm."
+        },
+        "chest": {
+          "name": "Chest circumference",
+          "description": "Chest circumference in cm."
+        },
+        "belly": {
+          "name": "Belly circumference",
+          "description": "Belly circumference in cm."
+        },
+        "hip": {
+          "name": "Hip circumference",
+          "description": "Hip circumference in cm."
+        },
+        "shoe": {
+          "name": "Shoe size",
+          "description": "Shoe size (EU)."
+        },
+        "bra": {
+          "name": "Bra size",
+          "description": "Bra size, for example 75B."
+        },
+        "top": {
+          "name": "Top size",
+          "description": "Size of tops, for example M or 92."
+        },
+        "pants": {
+          "name": "Trouser size",
+          "description": "Trouser size, for example W32 or 38."
+        },
+        "pants_length": {
+          "name": "Trouser length",
+          "description": "Trouser length."
+        },
+        "neck": {
+          "name": "Neck circumference",
+          "description": "Neck circumference in cm."
+        },
+        "shoulder": {
+          "name": "Shoulder width",
+          "description": "Shoulder width in cm."
+        },
+        "waist": {
+          "name": "Waist circumference",
+          "description": "Waist circumference in cm."
+        },
+        "upper_arm": {
+          "name": "Upper arm circumference",
+          "description": "Upper arm circumference in cm."
+        },
+        "wrist": {
+          "name": "Wrist circumference",
+          "description": "Wrist circumference in cm."
+        },
+        "arm_length": {
+          "name": "Arm length",
+          "description": "Arm length from shoulder to wrist in cm."
+        },
+        "thigh": {
+          "name": "Thigh circumference",
+          "description": "Thigh circumference in cm."
+        },
+        "knee": {
+          "name": "Knee circumference",
+          "description": "Knee circumference in cm."
+        },
+        "calf": {
+          "name": "Calf circumference",
+          "description": "Calf circumference in cm."
+        },
+        "ankle": {
+          "name": "Ankle circumference",
+          "description": "Ankle circumference in cm."
+        },
+        "inseam": {
+          "name": "Inseam length",
+          "description": "Inseam length in cm."
+        },
+        "fetal_weight": {
+          "name": "Estimated weight (unborn)",
+          "description": "Estimated weight of the unborn baby in g."
+        },
+        "fetal_length": {
+          "name": "Length (unborn)",
+          "description": "Length of the unborn baby in cm."
+        },
+        "fetal_head": {
+          "name": "Head circumference (unborn)",
+          "description": "Head circumference of the unborn baby in cm."
+        },
+        "fetal_belly": {
+          "name": "Abdominal circumference (unborn)",
+          "description": "Abdominal circumference of the unborn baby in cm."
+        },
+        "underbust": {
+          "name": "Underbust circumference",
+          "description": "Underbust circumference in cm."
+        },
+        "shoe_heels": {
+          "name": "Shoe size (heels)",
+          "description": "Shoe size of high-heeled shoes (EU)."
+        },
+        "ring_left": {
+          "name": "Ring size, left ring finger",
+          "description": "Ring size of the left ring finger (circumference in mm)."
+        },
+        "ring_right": {
+          "name": "Ring size, right ring finger",
+          "description": "Ring size of the right ring finger (circumference in mm)."
+        },
+        "jacket": {
+          "name": "Jacket size",
+          "description": "Size of jackets and coats, for example 50 or L."
+        },
+        "dress": {
+          "name": "Dress size",
+          "description": "Size of dresses and skirts, for example 38 or 104."
+        },
+        "underwear": {
+          "name": "Underwear size",
+          "description": "Underwear size, for example M or 98/104."
+        },
+        "socks": {
+          "name": "Sock size",
+          "description": "Sock size, for example 39-42."
+        },
+        "gloves": {
+          "name": "Glove size",
+          "description": "Glove size, for example 8 or M."
+        },
+        "hat": {
+          "name": "Hat size",
+          "description": "Size of hats and caps, for example 56."
+        },
+        "temperature": {
+          "name": "Body temperature",
+          "description": "Body temperature in °C."
+        },
+        "bp_systolic": {
+          "name": "Blood pressure (systolic)",
+          "description": "Systolic blood pressure in mmHg."
+        },
+        "bp_diastolic": {
+          "name": "Blood pressure (diastolic)",
+          "description": "Diastolic blood pressure in mmHg."
+        },
+        "heart_rate": {
+          "name": "Heart rate",
+          "description": "Heart rate in beats per minute."
+        },
+        "resting_pulse": {
+          "name": "Resting pulse",
+          "description": "Resting pulse in beats per minute."
+        },
+        "diaper_size": {
+          "name": "Diaper size",
+          "description": "Diaper size, for example 3 or Midi."
+        },
+        "fetal_bpd": {
+          "name": "Biparietal diameter (ultrasound)",
+          "description": "Biparietal diameter (BPD) from the ultrasound in mm."
+        },
+        "fetal_femur": {
+          "name": "Femur length (ultrasound)",
+          "description": "Femur length (FL) from the ultrasound in mm."
+        },
+        "fetal_heartrate": {
+          "name": "Heart rate (ultrasound)",
+          "description": "Heart rate of the unborn baby in beats per minute."
+        },
+        "fetal_fluid": {
+          "name": "Amniotic fluid index (ultrasound)",
+          "description": "Amniotic fluid index (AFI) from the ultrasound in cm."
+        },
+        "temperature_site": {
+          "name": "Temperature measured at",
+          "description": "Where the temperature was measured: rectal, ear, mouth, forehead or armpit. It sets the limits of the assessment."
+        },
+        "note": {
+          "name": "Note",
+          "description": "Optional note for the entry."
+        },
+        "time": {
+          "name": "Time",
+          "description": "Time of the measurement. Without date and time the current time is used; values with the same date and time are combined."
+        }
+      }
+    },
+    "add_diary_event": {
+      "name": "Add diary event",
+      "description": "Adds an entry to the baby diary.",
+      "fields": {
+        "person": {
+          "name": "Person",
+          "description": "Name of the person as entered in the panel."
+        },
+        "type": {
+          "name": "Type",
+          "description": "Type of event: feeding, diaper, sleep, bilirubin, medication, activity, pumping, symptom, doctor, tooth or other."
+        },
+        "time": {
+          "name": "Time",
+          "description": "Time of the event. Defaults to now."
+        },
+        "end": {
+          "name": "End",
+          "description": "End of a sleep."
+        },
+        "kind": {
+          "name": "Kind",
+          "description": "Feeding: breast, bottle or solid. Medication: medicine, vitamin or vaccination. Activity: bath, walk, tummy, play or massage. Symptom: cough, cold, vomiting, diarrhea, rash, teething, pain, other. Doctor visit: checkup, illness, vaccination, emergency, other."
+        },
+        "amount_ml": {
+          "name": "Amount (ml)",
+          "description": "Amount of milk in ml."
+        },
+        "duration_min": {
+          "name": "Duration (min)",
+          "description": "Duration of the feeding in minutes."
+        },
+        "urine": {
+          "name": "Urine",
+          "description": "The diaper contains urine."
+        },
+        "stool": {
+          "name": "Stool",
+          "description": "The diaper contains stool."
+        },
+        "stool_color": {
+          "name": "Stool colour",
+          "description": "yellow, green, brown, black, red or pale."
+        },
+        "value": {
+          "name": "Bilirubin value",
+          "description": "Bilirubin value in the given unit."
+        },
+        "unit": {
+          "name": "Unit",
+          "description": "umol (µmol/l) or mgdl (mg/dl). Defaults to umol."
+        },
+        "label": {
+          "name": "Label",
+          "description": "Name of a medication or description of an event of the type other."
+        },
+        "note": {
+          "name": "Note",
+          "description": "Optional note."
+        },
+        "side": {
+          "name": "Side",
+          "description": "Breast side of a breastfeeding or of pumping: left, right or both."
+        },
+        "dose": {
+          "name": "Dose",
+          "description": "Dose of a medication, for example \"2.5 ml\"."
+        },
+        "interval_h": {
+          "name": "Minimum interval",
+          "description": "Minimum hours between two doses of this medicine, as prescribed or on the package leaflet."
+        },
+        "max_per_day": {
+          "name": "Maximum per day",
+          "description": "Maximum number of doses within 24 hours, as prescribed or on the package leaflet."
+        },
+        "severity": {
+          "name": "Severity",
+          "description": "Symptom: mild, moderate or severe."
+        },
+        "food": {
+          "name": "Food",
+          "description": "Solid food: what was eaten."
+        },
+        "reaction": {
+          "name": "Reaction",
+          "description": "Solid food: none, rash, vomiting, diarrhea or other."
+        },
+        "tooth": {
+          "name": "Tooth",
+          "description": "Milk tooth in FDI numbering (51-55, 61-65, 71-75, 81-85)."
+        }
+      }
+    },
+    "start_sleep": {
+      "name": "Start sleep",
+      "description": "Starts the sleep timer of a child (does nothing if a sleep is already running).",
+      "fields": {
+        "person": {
+          "name": "Person",
+          "description": "Name of the child as entered in the panel."
+        },
+        "time": {
+          "name": "Time",
+          "description": "Time of the change. Defaults to now."
+        }
+      }
+    },
+    "stop_sleep": {
+      "name": "End sleep",
+      "description": "Ends the running sleep of a child.",
+      "fields": {
+        "person": {
+          "name": "Person",
+          "description": "Name of the child as entered in the panel."
+        },
+        "time": {
+          "name": "Time",
+          "description": "Time of the change. Defaults to now."
+        }
+      }
+    },
+    "start_feeding": {
+      "name": "Start breastfeeding",
+      "description": "Starts the breastfeeding timer (does nothing if one is running).",
+      "fields": {
+        "person": {
+          "name": "Person",
+          "description": "Name of the child as entered in the panel."
+        },
+        "side": {
+          "name": "Side",
+          "description": "left, right or both; defaults to the other breast than last time."
+        },
+        "time": {
+          "name": "Time",
+          "description": "Time. Defaults to now."
+        }
+      }
+    },
+    "stop_feeding": {
+      "name": "Stop breastfeeding",
+      "description": "Ends the running breastfeeding timer; the duration follows from start and end.",
+      "fields": {
+        "person": {
+          "name": "Person",
+          "description": "Name of the child as entered in the panel."
+        },
+        "time": {
+          "name": "Time",
+          "description": "Time. Defaults to now."
+        }
+      }
+    },
+    "start_pumping": {
+      "name": "Start pumping",
+      "description": "Starts the pumping timer (does nothing if one is running).",
+      "fields": {
+        "person": {
+          "name": "Person",
+          "description": "Name of the child as entered in the panel."
+        },
+        "time": {
+          "name": "Time",
+          "description": "Time. Defaults to now."
+        },
+        "side": {
+          "name": "Side",
+          "description": "left, right or both (default)."
+        }
+      }
+    },
+    "stop_pumping": {
+      "name": "Stop pumping",
+      "description": "Ends the running pumping timer.",
+      "fields": {
+        "person": {
+          "name": "Person",
+          "description": "Name of the child as entered in the panel."
+        },
+        "time": {
+          "name": "Time",
+          "description": "Time. Defaults to now."
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Timer notifications",
+        "description": "Phones (companion app) that get a notification with a running clock and a stop button when sleep or breastfeeding starts. The clock runs on Android devices.",
+        "data": {
+          "notify_sleep": "Sleep",
+          "notify_feeding": "Breastfeeding and pumping",
+          "notify_reminders": "Reminders"
+        },
+        "data_description": {
+          "notify_sleep": "for example mobile_app_pixel",
+          "notify_feeding": "for example only the mother's phone",
+          "notify_reminders": "Phones for due reminders"
+        }
+      }
+    }
+  }
+}

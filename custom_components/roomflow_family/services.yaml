@@ -1,0 +1,560 @@
+add_measurement:
+  fields:
+    person:
+      required: true
+      example: "Luca"
+      selector:
+        text:
+    date:
+      selector:
+        date:
+    time:
+      selector:
+        time:
+    height:
+      selector:
+        number:
+          min: 20
+          max: 260
+          step: 0.1
+          unit_of_measurement: cm
+          mode: box
+    weight:
+      selector:
+        number:
+          min: 0.3
+          max: 400
+          step: 0.01
+          unit_of_measurement: kg
+          mode: box
+    head:
+      selector:
+        number:
+          min: 20
+          max: 80
+          step: 0.1
+          unit_of_measurement: cm
+          mode: box
+    chest:
+      selector:
+        number:
+          min: 20
+          max: 200
+          step: 0.1
+          unit_of_measurement: cm
+          mode: box
+    belly:
+      selector:
+        number:
+          min: 20
+          max: 250
+          step: 0.1
+          unit_of_measurement: cm
+          mode: box
+    hip:
+      selector:
+        number:
+          min: 20
+          max: 250
+          step: 0.1
+          unit_of_measurement: cm
+          mode: box
+    shoe:
+      selector:
+        number:
+          min: 15
+          max: 60
+          step: 0.5
+          mode: box
+    bra:
+      example: "75B"
+      selector:
+        text:
+    top:
+      example: "M"
+      selector:
+        text:
+    pants:
+      example: "W32"
+      selector:
+        text:
+    pants_length:
+      selector:
+        number:
+          min: 10
+          max: 130
+          step: 1
+          mode: box
+    neck:
+      selector:
+        number:
+          min: 15
+          max: 70
+          step: 0.1
+          unit_of_measurement: cm
+          mode: box
+    shoulder:
+      selector:
+        number:
+          min: 10
+          max: 80
+          step: 0.1
+          unit_of_measurement: cm
+          mode: box
+    waist:
+      selector:
+        number:
+          min: 20
+          max: 250
+          step: 0.1
+          unit_of_measurement: cm
+          mode: box
+    upper_arm:
+      selector:
+        number:
+          min: 8
+          max: 80
+          step: 0.1
+          unit_of_measurement: cm
+          mode: box
+    wrist:
+      selector:
+        number:
+          min: 5
+          max: 40
+          step: 0.1
+          unit_of_measurement: cm
+          mode: box
+    arm_length:
+      selector:
+        number:
+          min: 10
+          max: 100
+          step: 0.1
+          unit_of_measurement: cm
+          mode: box
+    thigh:
+      selector:
+        number:
+          min: 15
+          max: 120
+          step: 0.1
+          unit_of_measurement: cm
+          mode: box
+    knee:
+      selector:
+        number:
+          min: 10
+          max: 80
+          step: 0.1
+          unit_of_measurement: cm
+          mode: box
+    calf:
+      selector:
+        number:
+          min: 10
+          max: 80
+          step: 0.1
+          unit_of_measurement: cm
+          mode: box
+    ankle:
+      selector:
+        number:
+          min: 8
+          max: 50
+          step: 0.1
+          unit_of_measurement: cm
+          mode: box
+    inseam:
+      selector:
+        number:
+          min: 10
+          max: 110
+          step: 0.1
+          unit_of_measurement: cm
+          mode: box
+    fetal_weight:
+      selector:
+        number:
+          min: 1
+          max: 6000
+          step: 1
+          unit_of_measurement: g
+          mode: box
+    fetal_length:
+      selector:
+        number:
+          min: 1
+          max: 65
+          step: 0.1
+          unit_of_measurement: cm
+          mode: box
+    fetal_head:
+      selector:
+        number:
+          min: 3
+          max: 40
+          step: 0.1
+          unit_of_measurement: cm
+          mode: box
+    fetal_belly:
+      selector:
+        number:
+          min: 3
+          max: 45
+          step: 0.1
+          unit_of_measurement: cm
+          mode: box
+    underbust:
+      selector:
+        number:
+          min: 20
+          max: 200
+          step: 0.1
+          unit_of_measurement: cm
+          mode: box
+    shoe_heels:
+      selector:
+        number:
+          min: 15
+          max: 60
+          step: 0.5
+          mode: box
+    ring_left:
+      selector:
+        number:
+          min: 30
+          max: 80
+          step: 0.5
+          mode: box
+    ring_right:
+      selector:
+        number:
+          min: 30
+          max: 80
+          step: 0.5
+          mode: box
+    jacket:
+      selector:
+        text:
+    dress:
+      selector:
+        text:
+    underwear:
+      selector:
+        text:
+    socks:
+      selector:
+        text:
+    gloves:
+      selector:
+        text:
+    hat:
+      selector:
+        text:
+    temperature:
+      selector:
+        number:
+          min: 30
+          max: 45
+          step: 0.1
+          unit_of_measurement: °C
+          mode: box
+    bp_systolic:
+      selector:
+        number:
+          min: 40
+          max: 260
+          step: 1
+          unit_of_measurement: mmHg
+          mode: box
+    bp_diastolic:
+      selector:
+        number:
+          min: 20
+          max: 160
+          step: 1
+          unit_of_measurement: mmHg
+          mode: box
+    heart_rate:
+      selector:
+        number:
+          min: 20
+          max: 260
+          step: 1
+          unit_of_measurement: bpm
+          mode: box
+    resting_pulse:
+      selector:
+        number:
+          min: 20
+          max: 220
+          step: 1
+          unit_of_measurement: bpm
+          mode: box
+    diaper_size:
+      selector:
+        text:
+    fetal_bpd:
+      selector:
+        number:
+          min: 5
+          max: 110
+          step: 1
+          unit_of_measurement: mm
+          mode: box
+    fetal_femur:
+      selector:
+        number:
+          min: 3
+          max: 90
+          step: 1
+          unit_of_measurement: mm
+          mode: box
+    fetal_heartrate:
+      selector:
+        number:
+          min: 60
+          max: 220
+          step: 1
+          unit_of_measurement: bpm
+          mode: box
+    fetal_fluid:
+      selector:
+        number:
+          min: 0.5
+          max: 40
+          step: 0.1
+          unit_of_measurement: cm
+          mode: box
+    temperature_site:
+      selector:
+        select:
+          options:
+            - rectal
+            - ear
+            - mouth
+            - forehead
+            - armpit
+    note:
+      selector:
+        text:
+
+add_diary_event:
+  fields:
+    person:
+      required: true
+      example: "Luca"
+      selector:
+        text:
+    type:
+      required: true
+      selector:
+        select:
+          options:
+            - feeding
+            - diaper
+            - sleep
+            - bilirubin
+            - medication
+            - activity
+            - pumping
+            - symptom
+            - doctor
+            - tooth
+            - other
+    time:
+      selector:
+        datetime:
+    end:
+      selector:
+        datetime:
+    kind:
+      selector:
+        select:
+          options:
+            - breast
+            - bottle
+            - solid
+            - medicine
+            - vitamin
+            - vaccination
+            - bath
+            - walk
+            - tummy
+            - play
+            - massage
+    side:
+      selector:
+        select:
+          options:
+            - left
+            - right
+            - both
+    dose:
+      selector:
+        text:
+    severity:
+      selector:
+        select:
+          options:
+            - mild
+            - moderate
+            - severe
+    food:
+      selector:
+        text:
+    reaction:
+      selector:
+        select:
+          options:
+            - none
+            - rash
+            - vomiting
+            - diarrhea
+            - other
+    tooth:
+      selector:
+        number:
+          min: 51
+          max: 85
+          mode: box
+    interval_h:
+      selector:
+        number:
+          min: 0.5
+          max: 72
+          step: 0.5
+          unit_of_measurement: h
+          mode: box
+    max_per_day:
+      selector:
+        number:
+          min: 1
+          max: 24
+          mode: box
+    amount_ml:
+      selector:
+        number:
+          min: 1
+          max: 500
+          step: 5
+          unit_of_measurement: ml
+          mode: box
+    duration_min:
+      selector:
+        number:
+          min: 1
+          max: 240
+          step: 1
+          unit_of_measurement: min
+          mode: box
+    urine:
+      selector:
+        boolean:
+    stool:
+      selector:
+        boolean:
+    stool_color:
+      selector:
+        select:
+          options:
+            - yellow
+            - green
+            - brown
+            - black
+            - red
+            - pale
+    value:
+      selector:
+        number:
+          min: 0
+          max: 700
+          step: 0.1
+          mode: box
+    unit:
+      selector:
+        select:
+          options:
+            - umol
+            - mgdl
+    label:
+      selector:
+        text:
+    note:
+      selector:
+        text:
+start_sleep:
+  fields:
+    person:
+      required: true
+      example: "Luca"
+      selector:
+        text:
+    time:
+      selector:
+        datetime:
+stop_sleep:
+  fields:
+    person:
+      required: true
+      example: "Luca"
+      selector:
+        text:
+    time:
+      selector:
+        datetime:
+start_feeding:
+  fields:
+    person:
+      required: true
+      example: "Luca"
+      selector:
+        text:
+    side:
+      selector:
+        select:
+          options:
+            - left
+            - right
+            - both
+    time:
+      selector:
+        datetime:
+stop_feeding:
+  fields:
+    person:
+      required: true
+      example: "Luca"
+      selector:
+        text:
+    time:
+      selector:
+        datetime:
+start_pumping:
+  fields:
+    person:
+      required: true
+      example: "Luca"
+      selector:
+        text:
+    side:
+      selector:
+        select:
+          options:
+            - left
+            - right
+            - both
+    time:
+      selector:
+        datetime:
+stop_pumping:
+  fields:
+    person:
+      required: true
+      example: "Luca"
+      selector:
+        text:
+    time:
+      selector:
+        datetime:
